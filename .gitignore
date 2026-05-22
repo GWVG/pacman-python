@@ -1,0 +1,15 @@
+# runtime output
+highscores.json
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# editor
+.vscode/
+.idea/
+*.swp
+
+tmp

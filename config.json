@@ -1,0 +1,11 @@
+{
+    "highscore_file": "highscores.json",
+    "lives": 3,
+    "width": 10,
+    "height": 10,
+    "seed": 42,
+    "pts_pacgum": 1,
+    "pts_super": 10,
+    "pts_ghost": 100,
+    "max_time": 100
+}
