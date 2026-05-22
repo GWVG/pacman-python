@@ -1,4 +1,4 @@
-# Pac-Man
+# Pac-Man in Python
 
 A Python Pac-Man game with split UI and simulation layers.
 
